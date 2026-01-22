@@ -228,7 +228,7 @@ class _LobbyScreenState extends State<LobbyScreen> {
             '똥피하기',
             style: GoogleFonts.notoSansKr(
               fontSize: 64,
-              fontWeight: FontWeight.black,
+              fontWeight: FontWeight.w900,
               color: const Color(0xFF25F46A),
               fontStyle: FontStyle.italic,
               shadows: [

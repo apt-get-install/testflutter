@@ -286,8 +286,8 @@ class _GameScreenState extends State<GameScreen> with SingleTickerProviderStateM
                   border: Border.all(color: Colors.white.withOpacity(0.1)),
                 ),
                 child: Row(
-                  baseline: TextBaseline.alphabetic,
                   crossAxisAlignment: CrossAxisAlignment.baseline,
+                  textBaseline: TextBaseline.alphabetic,
                   children: [
                     Text(
                       seconds,
